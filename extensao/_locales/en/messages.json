@@ -1,0 +1,104 @@
+{
+  "language": {
+    "message": "en"
+  },
+  "extension_name": {
+    "message": "Block Bets — Gambling Website Blocker"
+  },
+  "extension_description": {
+    "message": "Block gambling websites in Chrome and take a moment before deciding what to do next."
+  },
+  "checking": {
+    "message": "Checking automatic protection…"
+  },
+  "domains_label": {
+    "message": "Extra domains to block"
+  },
+  "domains_hint": {
+    "message": "Enter one domain or URL per line."
+  },
+  "save": {
+    "message": "Save list"
+  },
+  "invalid_domain": {
+    "message": "Check the address on line {0}."
+  },
+  "saved": {
+    "message": "List saved."
+  },
+  "save_failed": {
+    "message": "Could not save the list. Your previous list is still active."
+  },
+  "protection_on": {
+    "message": "Automatic protection is active"
+  },
+  "protection_partial": {
+    "message": "Active lists: {0} of {1}."
+  },
+  "protection_failed": {
+    "message": "Could not check automatic protection."
+  },
+  "load_failed": {
+    "message": "Could not load your custom domains."
+  },
+  "block_title": {
+    "message": "Access blocked · Block Bets"
+  },
+  "about_use": {
+    "message": "About gambling and health"
+  },
+  "access_blocked": {
+    "message": "Access blocked"
+  },
+  "moment": {
+    "message": "A moment to choose."
+  },
+  "block_reason": {
+    "message": "This address is on a blocklist. If you’d like, take 30 seconds before deciding what to do next."
+  },
+  "start_pause": {
+    "message": "Start pause"
+  },
+  "stop_pause": {
+    "message": "End pause"
+  },
+  "back": {
+    "message": "Go back"
+  },
+  "breathe": {
+    "message": "Breathe at your own pace"
+  },
+  "when_attention": {
+    "message": "When is gambling a concern?"
+  },
+  "educational_text": {
+    "message": "Chasing losses, hiding spending, or neglecting responsibilities can be signs that it is time to seek support."
+  },
+  "support_title": {
+    "message": "How to find support"
+  },
+  "support_text": {
+    "message": "If gambling is affecting your daily life or finances, speak with a mental health professional or a local gambling support service."
+  },
+  "who_source": {
+    "message": "WHO information on gambling harms"
+  },
+  "local_privacy": {
+    "message": "Blocking happens in this browser. The extension does not log attempted visits."
+  },
+  "pause_started": {
+    "message": "Pause started."
+  },
+  "pause_stopped": {
+    "message": "Pause ended."
+  },
+  "pause_completed": {
+    "message": "Pause complete."
+  },
+  "no_previous": {
+    "message": "There’s no previous page. You can close this tab."
+  },
+  "exclusion_source": {
+    "message": "Self-exclusion in Brazil (Portuguese)"
+  }
+}

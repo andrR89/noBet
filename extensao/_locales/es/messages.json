@@ -1,0 +1,104 @@
+{
+  "language": {
+    "message": "es"
+  },
+  "extension_name": {
+    "message": "Block Bets — Bloqueador de sitios de apuestas"
+  },
+  "extension_description": {
+    "message": "Bloquea sitios de apuestas en Chrome y haz una pausa antes de decidir qué hacer después."
+  },
+  "checking": {
+    "message": "Comprobando el bloqueo automático…"
+  },
+  "domains_label": {
+    "message": "Dominios adicionales que bloquear"
+  },
+  "domains_hint": {
+    "message": "Introduce un dominio o una dirección por línea."
+  },
+  "save": {
+    "message": "Guardar lista"
+  },
+  "invalid_domain": {
+    "message": "Revisa la dirección de la línea {0}."
+  },
+  "saved": {
+    "message": "Lista guardada."
+  },
+  "save_failed": {
+    "message": "No se pudo guardar la lista. La lista anterior sigue activa."
+  },
+  "protection_on": {
+    "message": "Bloqueo automático activo"
+  },
+  "protection_partial": {
+    "message": "Listas activas: {0} de {1}."
+  },
+  "protection_failed": {
+    "message": "No se pudo comprobar el bloqueo automático."
+  },
+  "load_failed": {
+    "message": "No se pudieron cargar tus dominios personalizados."
+  },
+  "block_title": {
+    "message": "Acceso bloqueado · Block Bets"
+  },
+  "about_use": {
+    "message": "Sobre las apuestas y la salud"
+  },
+  "access_blocked": {
+    "message": "Acceso bloqueado"
+  },
+  "moment": {
+    "message": "Un momento para decidir."
+  },
+  "block_reason": {
+    "message": "Esta dirección está en una lista de bloqueo. Si quieres, tómate 30 segundos antes de decidir qué hacer después."
+  },
+  "start_pause": {
+    "message": "Iniciar pausa"
+  },
+  "stop_pause": {
+    "message": "Terminar pausa"
+  },
+  "back": {
+    "message": "Volver"
+  },
+  "breathe": {
+    "message": "Respira a tu ritmo"
+  },
+  "when_attention": {
+    "message": "¿Cuándo conviene buscar ayuda?"
+  },
+  "educational_text": {
+    "message": "Intentar recuperar pérdidas apostando más, ocultar gastos o descuidar responsabilidades son señales que merecen atención."
+  },
+  "support_title": {
+    "message": "Cómo buscar apoyo"
+  },
+  "support_text": {
+    "message": "Si las apuestas afectan a tu vida o a tu economía, habla con un profesional de la salud mental o con un servicio local de apoyo."
+  },
+  "who_source": {
+    "message": "Información de la OMS sobre los daños de las apuestas (en inglés)"
+  },
+  "local_privacy": {
+    "message": "El bloqueo se aplica en este navegador. La extensión no registra los intentos de acceso."
+  },
+  "pause_started": {
+    "message": "Pausa iniciada."
+  },
+  "pause_stopped": {
+    "message": "Pausa terminada."
+  },
+  "pause_completed": {
+    "message": "Pausa completada."
+  },
+  "no_previous": {
+    "message": "No hay una página anterior. Puedes cerrar esta pestaña."
+  },
+  "exclusion_source": {
+    "message": "Autoexclusión de apuestas en Brasil (en portugués)"
+  }
+}

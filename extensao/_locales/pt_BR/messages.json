@@ -1,0 +1,104 @@
+{
+  "language": {
+    "message": "pt-BR"
+  },
+  "extension_name": {
+    "message": "Block Bets — Bloqueador de sites de apostas"
+  },
+  "extension_description": {
+    "message": "Bloqueie sites de apostas no Chrome e faça uma pausa antes de decidir o que fazer a seguir."
+  },
+  "checking": {
+    "message": "Verificando o bloqueio automático…"
+  },
+  "domains_label": {
+    "message": "Domínios extras para bloquear"
+  },
+  "domains_hint": {
+    "message": "Digite um domínio ou endereço por linha."
+  },
+  "save": {
+    "message": "Salvar lista"
+  },
+  "invalid_domain": {
+    "message": "Confira o endereço na linha {0}."
+  },
+  "saved": {
+    "message": "Lista salva."
+  },
+  "save_failed": {
+    "message": "Não foi possível salvar. A lista anterior continua ativa."
+  },
+  "protection_on": {
+    "message": "Bloqueio automático ativo"
+  },
+  "protection_partial": {
+    "message": "Listas ativas: {0} de {1}."
+  },
+  "protection_failed": {
+    "message": "Não foi possível verificar o bloqueio automático."
+  },
+  "load_failed": {
+    "message": "Não foi possível ler os domínios personalizados."
+  },
+  "block_title": {
+    "message": "Acesso bloqueado · Block Bets"
+  },
+  "about_use": {
+    "message": "Sobre apostas e saúde"
+  },
+  "access_blocked": {
+    "message": "Acesso bloqueado"
+  },
+  "moment": {
+    "message": "Um momento para escolher."
+  },
+  "block_reason": {
+    "message": "Este endereço está na lista de bloqueio. Se quiser, tire 30 segundos antes de decidir o que fazer a seguir."
+  },
+  "start_pause": {
+    "message": "Começar pausa"
+  },
+  "stop_pause": {
+    "message": "Encerrar pausa"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "breathe": {
+    "message": "Respire no seu ritmo"
+  },
+  "when_attention": {
+    "message": "Quando as apostas merecem atenção?"
+  },
+  "educational_text": {
+    "message": "Tentar recuperar perdas com novas apostas, esconder gastos ou deixar responsabilidades de lado são sinais que merecem atenção. Buscar apoio pode ajudar a lidar com a vontade de apostar e com os prejuízos."
+  },
+  "support_title": {
+    "message": "Onde buscar ajuda no Brasil"
+  },
+  "support_text": {
+    "message": "Você pode procurar uma UBS ou um CAPS. Também é possível verificar as opções de atendimento pelo Meu SUS Digital. A autoexclusão centralizada é outro recurso disponível no Brasil."
+  },
+  "who_source": {
+    "message": "Veja onde buscar apoio no SUS"
+  },
+  "local_privacy": {
+    "message": "O bloqueio acontece neste navegador. A extensão não registra as tentativas de acesso."
+  },
+  "pause_started": {
+    "message": "Pausa iniciada."
+  },
+  "pause_stopped": {
+    "message": "Pausa encerrada."
+  },
+  "pause_completed": {
+    "message": "Pausa concluída."
+  },
+  "no_previous": {
+    "message": "Não há página anterior. Você pode fechar esta aba."
+  },
+  "exclusion_source": {
+    "message": "Conheça a autoexclusão de apostas no Brasil"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "language": {
+    "message": "fr"
+  },
+  "extension_name": {
+    "message": "Block Bets — Bloqueur de sites de jeux d’argent"
+  },
+  "extension_description": {
+    "message": "Bloquez les sites de jeux d’argent dans Chrome et prenez un moment avant de décider de la suite."
+  },
+  "checking": {
+    "message": "Vérification du blocage automatique…"
+  },
+  "domains_label": {
+    "message": "Domaines supplémentaires à bloquer"
+  },
+  "domains_hint": {
+    "message": "Saisissez un domaine ou une adresse par ligne."
+  },
+  "save": {
+    "message": "Enregistrer la liste"
+  },
+  "invalid_domain": {
+    "message": "Vérifiez l’adresse à la ligne {0}."
+  },
+  "saved": {
+    "message": "Liste enregistrée."
+  },
+  "save_failed": {
+    "message": "Impossible d’enregistrer la liste. La liste précédente reste active."
+  },
+  "protection_on": {
+    "message": "Blocage automatique actif"
+  },
+  "protection_partial": {
+    "message": "Listes actives : {0} sur {1}."
+  },
+  "protection_failed": {
+    "message": "Impossible de vérifier le blocage automatique."
+  },
+  "load_failed": {
+    "message": "Impossible de charger les domaines personnalisés."
+  },
+  "block_title": {
+    "message": "Accès bloqué · Block Bets"
+  },
+  "about_use": {
+    "message": "Jeux d’argent et santé"
+  },
+  "access_blocked": {
+    "message": "Accès bloqué"
+  },
+  "moment": {
+    "message": "Un moment pour choisir."
+  },
+  "block_reason": {
+    "message": "Cette adresse figure sur une liste de blocage. Si vous le souhaitez, prenez 30 secondes avant de décider de la suite."
+  },
+  "start_pause": {
+    "message": "Commencer la pause"
+  },
+  "stop_pause": {
+    "message": "Terminer la pause"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "breathe": {
+    "message": "Respirez à votre rythme"
+  },
+  "when_attention": {
+    "message": "Quand demander de l’aide ?"
+  },
+  "educational_text": {
+    "message": "Tenter de se refaire, cacher ses dépenses ou négliger ses responsabilités sont des signes qui méritent votre attention."
+  },
+  "support_title": {
+    "message": "Comment trouver de l’aide"
+  },
+  "support_text": {
+    "message": "Si les jeux d’argent pèsent sur votre vie ou vos finances, parlez-en à un professionnel de santé mentale ou à un service local d’accompagnement."
+  },
+  "who_source": {
+    "message": "Informations de l’OMS sur les jeux d’argent (en anglais)"
+  },
+  "local_privacy": {
+    "message": "Le blocage s’effectue dans ce navigateur. L’extension n’enregistre pas les tentatives d’accès."
+  },
+  "pause_started": {
+    "message": "Pause commencée."
+  },
+  "pause_stopped": {
+    "message": "Pause terminée."
+  },
+  "pause_completed": {
+    "message": "Pause terminée."
+  },
+  "no_previous": {
+    "message": "Il n’y a pas de page précédente. Vous pouvez fermer cet onglet."
+  },
+  "exclusion_source": {
+    "message": "Auto-exclusion des jeux d’argent au Brésil (en portugais)"
+  }
+}

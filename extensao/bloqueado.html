@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="block_title">Access blocked · Block Bets</title>
+  <link rel="stylesheet" href="tema.css">
+  <link rel="stylesheet" href="bloqueado.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca"><span class="simbolo" aria-hidden="true"></span> Block Bets</div>
+    <a href="#entender" data-i18n="about_use">About gambling and health</a>
+  </header>
+  <main>
+    <section class="principal" aria-labelledby="titulo">
+      <div class="mensagem">
+        <p class="estado" data-i18n="access_blocked">Access blocked</p>
+        <h1 id="titulo" data-i18n="moment">A moment to choose.</h1>
+        <p data-i18n="block_reason">This address is on a blocklist. If you’d like, take 30 seconds before deciding what to do next.</p>
+        <div class="acoes">
+          <button id="pausar" type="button" data-i18n="start_pause">Start pause</button>
+          <button id="voltar" class="secundario" type="button" data-i18n="back">Go back</button>
+        </div>
+        <p id="status" role="status"></p>
+      </div>
+      <div class="visual">
+        <div class="orbita" aria-hidden="true"><div class="nucleo"></div></div>
+        <p id="tempo" aria-hidden="true">0:30</p>
+        <p id="instrucao" data-i18n="breathe">Breathe at your own pace</p>
+      </div>
+    </section>
+    <section id="entender" class="entender" aria-labelledby="titulo-entender">
+      <h2 id="titulo-entender" data-i18n="when_attention">When is gambling a concern?</h2>
+      <p data-i18n="educational_text">Chasing losses, hiding spending, or neglecting responsibilities can be signs that it is time to seek support.</p>
+      <details>
+        <summary data-i18n="support_title">How to find support</summary>
+        <p data-i18n="support_text">If gambling is affecting your daily life or finances, speak with a mental health professional or a local gambling support service.</p>
+        <a href="https://www.who.int/news-room/fact-sheets/detail/gambling/" target="_blank" rel="noopener noreferrer" data-i18n="who_source">WHO information on gambling harms</a>
+        <p><a href="https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/autoexclusao/perguntas-frequentes-autoexclusao/" target="_blank" rel="noopener noreferrer" data-i18n="exclusion_source">Self-exclusion in Brazil (Portuguese)</a></p>
+      </details>
+    </section>
+  </main>
+  <footer data-i18n="local_privacy">Blocking happens in this browser. The extension does not log attempted visits.</footer>
+  <script src="bloqueado.js" type="module"></script>
+</body>
+</html>

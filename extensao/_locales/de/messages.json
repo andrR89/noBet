@@ -1,0 +1,104 @@
+{
+  "language": {
+    "message": "de"
+  },
+  "extension_name": {
+    "message": "Block Bets — Blocker für Glücksspielseiten"
+  },
+  "extension_description": {
+    "message": "Blockieren Sie Glücksspielseiten in Chrome und nehmen Sie sich einen Moment für Ihre nächste Entscheidung."
+  },
+  "checking": {
+    "message": "Automatischer Schutz wird geprüft…"
+  },
+  "domains_label": {
+    "message": "Weitere Domains zum Blockieren"
+  },
+  "domains_hint": {
+    "message": "Geben Sie pro Zeile eine Domain oder Adresse ein."
+  },
+  "save": {
+    "message": "Liste speichern"
+  },
+  "invalid_domain": {
+    "message": "Prüfen Sie die Adresse in Zeile {0}."
+  },
+  "saved": {
+    "message": "Liste gespeichert."
+  },
+  "save_failed": {
+    "message": "Die Liste konnte nicht gespeichert werden. Die bisherige Liste bleibt aktiv."
+  },
+  "protection_on": {
+    "message": "Automatischer Schutz ist aktiv"
+  },
+  "protection_partial": {
+    "message": "Aktive Listen: {0} von {1}."
+  },
+  "protection_failed": {
+    "message": "Der automatische Schutz konnte nicht geprüft werden."
+  },
+  "load_failed": {
+    "message": "Die eigenen Domains konnten nicht geladen werden."
+  },
+  "block_title": {
+    "message": "Zugriff blockiert · Block Bets"
+  },
+  "about_use": {
+    "message": "Glücksspiel und Gesundheit"
+  },
+  "access_blocked": {
+    "message": "Zugriff blockiert"
+  },
+  "moment": {
+    "message": "Ein Moment zum Entscheiden."
+  },
+  "block_reason": {
+    "message": "Diese Adresse steht auf einer Sperrliste. Wenn Sie möchten, nehmen Sie sich 30 Sekunden Zeit, bevor Sie entscheiden, was Sie als Nächstes tun."
+  },
+  "start_pause": {
+    "message": "Pause starten"
+  },
+  "stop_pause": {
+    "message": "Pause beenden"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "breathe": {
+    "message": "Atmen Sie in Ihrem eigenen Tempo"
+  },
+  "when_attention": {
+    "message": "Wann ist Unterstützung sinnvoll?"
+  },
+  "educational_text": {
+    "message": "Verlusten hinterherzujagen, Ausgaben zu verheimlichen oder Pflichten zu vernachlässigen, kann ein Anlass sein, Unterstützung zu suchen."
+  },
+  "support_title": {
+    "message": "So finden Sie Unterstützung"
+  },
+  "support_text": {
+    "message": "Wenn Glücksspiel Ihren Alltag oder Ihre Finanzen belastet, wenden Sie sich an eine psychosoziale Fachkraft oder eine örtliche Glücksspielberatungsstelle."
+  },
+  "who_source": {
+    "message": "WHO-Informationen zu Glücksspiels­chäden (Englisch)"
+  },
+  "local_privacy": {
+    "message": "Die Sperre erfolgt in diesem Browser. Die Erweiterung protokolliert keine Zugriffsversuche."
+  },
+  "pause_started": {
+    "message": "Pause gestartet."
+  },
+  "pause_stopped": {
+    "message": "Pause beendet."
+  },
+  "pause_completed": {
+    "message": "Pause abgeschlossen."
+  },
+  "no_previous": {
+    "message": "Es gibt keine vorherige Seite. Sie können diesen Tab schließen."
+  },
+  "exclusion_source": {
+    "message": "Glücksspielsperre in Brasilien (Portugiesisch)"
+  }
+}
