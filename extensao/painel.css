@@ -7,6 +7,6 @@ p { margin: 0; color: var(--suave); font-size: 13px; }
 main { padding: 16px 20px 20px; }
 label { display: block; font-weight: 650; font-size: 14px; }
 #hint { margin: 3px 0 8px; }
-textarea { display: block; width: 100%; resize: vertical; padding: 9px; border: 1px solid var(--borda); border-radius: 8px; background: var(--superficie); color: inherit; font: 13px/1.5 ui-monospace, monospace; }
+textarea { display: block; width: 100%; resize: vertical; padding: 9px; border: 1px solid var(--borda); border-radius: 8px; background: #102623; color: inherit; font: 13px/1.5 ui-monospace, monospace; }
 button { margin-top: 12px; }
 #status:not(:empty) { margin-top: 10px; }

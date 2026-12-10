@@ -1,4 +1,4 @@
-body { margin: 0; background: radial-gradient(ellipse at 80% 10%, #262047, transparent 52%); }
+body { margin: 0; background: radial-gradient(ellipse at 80% 10%, #254f42, transparent 52%); }
 .topo, main, footer { width: min(calc(100% - 36px), 1080px); margin-inline: auto; }
 .topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 22px; }
 .topo a { font-size: 14px; }
@@ -10,8 +10,8 @@ body { margin: 0; background: radial-gradient(ellipse at 80% 10%, #262047, trans
   min-height: 440px;
   padding: clamp(22px, 7vw, 78px);
   border: 1px solid var(--borda);
-  border-radius: 25px;
-  background: linear-gradient(140deg, #212642, var(--superficie));
+  border-radius: 16px;
+  background: linear-gradient(140deg, #20433b, var(--superficie));
   animation: entrada .45s ease-out both;
 }
 @keyframes entrada { from { opacity: 0; transform: translateY(8px); } }
@@ -20,7 +20,7 @@ p { color: var(--suave); }
 h1 { margin: 0; font-size: clamp(36px, 6vw, 70px); line-height: 1.01; letter-spacing: -.055em; text-wrap: balance; }
 .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 .secundario { background: transparent; color: var(--texto); border-color: var(--borda); }
-.secundario:hover:not(:disabled) { background: #30375b; }
+.secundario:hover:not(:disabled) { background: #254c44; }
 #status:empty { display: none; }
 .visual { text-align: center; }
 .orbita {
@@ -29,16 +29,16 @@ h1 { margin: 0; font-size: clamp(36px, 6vw, 70px); line-height: 1.01; letter-spa
   width: min(100%, 230px);
   aspect-ratio: 1;
   margin-inline: auto;
-  border: 1px solid #7972b3;
-  border-radius: 50%;
-  background: radial-gradient(circle, #383065, #232039);
+  border: 1px solid #698977;
+  border-radius: 24%;
+  background: radial-gradient(circle, #405442, #172e29);
 }
 .nucleo {
-  width: 48%;
+  width: 52%;
   aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(circle at 40% 35%, #efddff, #9b91f7 72%);
-  box-shadow: 0 0 60px #aa94ff70;
+  border-radius: 24%;
+  background: linear-gradient(145deg, #fff0bc, #eaa94a 72%);
+  box-shadow: 0 0 60px #eaa94a55;
 }
 .em-pausa .nucleo { animation: respirar 6s ease-in-out infinite; }
 @keyframes respirar { 50% { transform: scale(1.35); } }

@@ -1,12 +1,12 @@
 :root {
   color-scheme: dark;
-  --fundo: #111427;
-  --superficie: #1b2038;
-  --borda: #434c71;
-  --texto: #f6f5ff;
-  --suave: #bec6e1;
-  --acento: #c8c5ff;
-  --sobre-acento: #211b4c;
+  --fundo: #0d211f;
+  --superficie: #142f2c;
+  --borda: #39625b;
+  --texto: #f2f9f5;
+  --suave: #b7d5ca;
+  --acento: #ffcf79;
+  --sobre-acento: #352300;
   background: var(--fundo);
   color: var(--texto);
   font: 16px/1.6 system-ui, sans-serif;
@@ -24,7 +24,7 @@ button {
   cursor: pointer;
   transition: background-color .18s ease;
 }
-button:hover:not(:disabled) { background: #e2dfff; }
+button:hover:not(:disabled) { background: #ffe0a4; }
 button:disabled { opacity: .55; cursor: default; }
 :focus-visible { outline: 2px solid var(--acento); outline-offset: 4px; }
 .marca { display: flex; align-items: center; gap: 9px; font-weight: 750; }
